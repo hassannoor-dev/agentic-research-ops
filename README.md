@@ -18,7 +18,7 @@
 
 ## Why This Project Exists
 
-Most junior AI repositories stop at single-turn prompt wrappers. **Agentic Research & Ops** implements a decoupled **MCP Host + Autonomous Agent Loop** in pure Python—without heavy wrapper frameworks—so an LLM can inspect persistent memory, reason across multiple tool-calling turns, record structured findings, generate prioritized action items, and output schema-enforced reports over a production REST API.
+**Agentic Research & Ops** implements a decoupled **MCP Host + Autonomous Agent Loop** in pure Python—without heavy wrapper frameworks—so an LLM can inspect persistent memory, reason across multiple tool-calling turns, record structured findings, generate prioritized action items, and output schema-enforced reports over a production REST API.
 
 ---
 
